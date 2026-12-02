@@ -3,4 +3,4 @@ project(fichier_et_flux)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(fichier_et_flux main.cpp)
+add_executable(fichier_et_flux main.cpp caesar.cpp)

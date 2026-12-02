@@ -3,8 +3,7 @@
 
 #include <string>
 
-std::string encrypt(std::string file_source, int key);
-std::string decrypt(std::string file_source,  int key);
+std::string caesar(const std::string& line, int key);
 
 #endif //CAESAR_H
 
