@@ -5,7 +5,11 @@
 
 using namespace std;
 
-string caesar(const string& line, const int key) {
+string decrypt(const string& line, const int key) {
+    return encrypt(line, -key);
+}
+
+string encrypt(const string& line, const int key) {
     string caesared_line;
 
     for (char c : line) {
@@ -14,10 +18,8 @@ string caesar(const string& line, const int key) {
 
         if (low_case || upp_case) {
             c += key;
-            caesared_line += c;
-        } else {
-            caesared_line += c;
         }
+        caesared_line += c;
     };
     return caesared_line;
 }
