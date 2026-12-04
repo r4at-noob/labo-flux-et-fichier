@@ -3,14 +3,12 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
-
-string decrypt(const string& line, const int key) {
+std::string decrypt(const std::string& line, const int key) {
     return encrypt(line, -key);
 }
 
-string encrypt(const string& line, const int key) {
-    string caesared_line;
+std::string encrypt(const std::string& line, const int key) {
+    std::string caesared_line;
 
     for (char c : line) {
         bool low_case = c >= 97 && c <=122;
